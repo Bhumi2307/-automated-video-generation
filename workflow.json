@@ -1,0 +1,127 @@
+
+{
+  "name": "Automated Video Generator",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "webhook/video",
+        "responseMode": "onReceived"
+      },
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 100]
+    },
+    {
+      "parameters": {
+        "operation": "download",
+        "url": "={{$json.file_url}}"
+      },
+      "name": "Download Input File",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [450, 100]
+    },
+    {
+      "parameters": {
+        "command": "python video_generator.py {{ $json.input_file }} -o {{ $json.output_file }} --duration {{ $json.slide_duration || 2.8 }} --resolution {{ $json.resolution || '1280x720' }}"
+      },
+      "name": "Execute Video Generation",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [650, 100]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json.stdout}}",
+              "value2": "successfully generated",
+              "operation": "contains"
+            }
+          ]
+        }
+      },
+      "name": "Check Success",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [850, 100]
+    },
+    {
+      "parameters": {
+        "url": "={{$json.webhook_url}}",
+        "method": "POST",
+        "bodyParametersJson": "={{{\"status\": \"success\", \"video_file\": \"{{ $json.output_file }}\", \"timestamp\": new Date().toISOString()}}}"
+      },
+      "name": "Send Success Notification",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [1050, 50]
+    },
+    {
+      "parameters": {
+        "url": "={{$json.webhook_url}}",
+        "method": "POST",
+        "bodyParametersJson": "={{{\"status\": \"error\", \"error\": \"{{ $json.stderr }}\", \"timestamp\": new Date().toISOString()}}}"
+      },
+      "name": "Send Error Notification",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [1050, 200]
+    }
+  ],
+  "connections": {
+    "Webhook Trigger": {
+      "main": [
+        [
+          {
+            "node": "Download Input File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Input File": {
+      "main": [
+        [
+          {
+            "node": "Execute Video Generation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute Video Generation": {
+      "main": [
+        [
+          {
+            "node": "Check Success",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Success": {
+      "main": [
+        [
+          {
+            "node": "Send Success Notification",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send Error Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

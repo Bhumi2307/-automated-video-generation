@@ -1,0 +1,7 @@
+Hello everyone!
+    Welcome to Python.
+    
+    Python is powerful.
+    Learn programming today.
+    
+    Start coding now!

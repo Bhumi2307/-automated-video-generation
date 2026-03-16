@@ -1,0 +1,211 @@
+2026-03-13 22:19:19,014 - WARNING - Failed to load config file: Expecting value: line 2 column 1 (char 1). Using defaults.
+2026-03-13 22:19:19,016 - INFO - Reading input from test_input.txt
+2026-03-13 22:19:19,019 - INFO - Using temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1
+2026-03-13 22:19:19,019 - INFO - Split text into 3 scenes
+2026-03-13 22:19:19,020 - INFO - Generated 3 scenes
+2026-03-13 22:19:19,073 - INFO - Generated slide 0: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1\slide_000.png
+2026-03-13 22:19:19,073 - INFO - Generating narration 0: 'Hello everyone! Welcome to Python....'
+2026-03-13 22:19:20,153 - INFO - Generated audio 0: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1\audio_000.mp3
+2026-03-13 22:19:20,385 - INFO - Generated slide 1: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1\slide_001.png
+2026-03-13 22:19:20,386 - INFO - Generating narration 1: 'Python is powerful. Learn programming today....'
+2026-03-13 22:19:21,232 - INFO - Generated audio 1: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1\audio_001.mp3
+2026-03-13 22:19:21,654 - INFO - Generated slide 2: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1\slide_002.png
+2026-03-13 22:19:21,655 - INFO - Generating narration 2: 'Start coding now!...'
+2026-03-13 22:19:22,056 - INFO - Generated audio 2: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1\audio_002.mp3
+2026-03-13 22:19:22,214 - INFO - Composing video with 3 slides
+2026-03-13 22:19:22,363 - INFO - Added clip 0: duration 3.14s
+2026-03-13 22:19:22,520 - INFO - Added clip 1: duration 3.55s
+2026-03-13 22:19:22,660 - INFO - Added clip 2: duration 2.00s
+2026-03-13 22:19:22,661 - INFO - Concatenating clips...
+2026-03-13 22:19:22,709 - INFO - Writing video to test_video.mp4...
+2026-03-13 22:19:27,291 - INFO - Video successfully created: test_video.mp4
+2026-03-13 22:19:27,291 - INFO - Video generation complete: test_video.mp4
+2026-03-13 22:19:27,293 - INFO - Cleaned up temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_wuvs_an1
+2026-03-13 22:19:27,296 - WARNING - Failed to load config file: Expecting value: line 2 column 1 (char 1). Using defaults.
+2026-03-13 22:19:27,319 - INFO - Using temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_k1a8fz2_
+2026-03-13 22:19:27,319 - INFO - Split text into 1 scenes
+2026-03-13 22:19:27,320 - INFO - Generated 1 scenes
+2026-03-13 22:19:27,481 - INFO - Generated slide 0: C:\Users\MYPC\AppData\Local\Temp\video_gen_k1a8fz2_\slide_000.png
+2026-03-13 22:19:27,484 - INFO - Generating narration 0: 'Welcome. Python Workshop. Learn Programming. Regis...'
+2026-03-13 22:19:27,962 - INFO - Generated audio 0: C:\Users\MYPC\AppData\Local\Temp\video_gen_k1a8fz2_\audio_000.mp3
+2026-03-13 22:19:28,121 - INFO - Composing video with 1 slides
+2026-03-13 22:19:28,271 - INFO - Added clip 0: duration 5.35s
+2026-03-13 22:19:28,271 - INFO - Concatenating clips...
+2026-03-13 22:19:28,317 - INFO - Writing video to test_custom.mp4...
+2026-03-13 22:19:34,568 - INFO - Video successfully created: test_custom.mp4
+2026-03-13 22:19:34,568 - INFO - Video generation complete: test_custom.mp4
+2026-03-13 22:19:34,571 - INFO - Cleaned up temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_k1a8fz2_
+2026-03-13 22:19:34,573 - WARNING - Failed to load config file: Expecting value: line 2 column 1 (char 1). Using defaults.
+2026-03-13 22:19:34,576 - INFO - Using temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_6v2n82hv
+2026-03-13 22:19:34,577 - ERROR - Video generation failed: Input text is empty
+2026-03-13 22:19:34,579 - INFO - Cleaned up temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_6v2n82hv
+2026-03-13 22:19:34,580 - ERROR - Failed to generate video: Input file not found: nonexistent.txt
+2026-03-13 22:20:41,053 - WARNING - Failed to load config file: Expecting value: line 2 column 1 (char 1). Using defaults.
+2026-03-13 22:20:41,054 - INFO - Configuration:
+{
+  "slide_duration": 2.8,
+  "resolution": [
+    1280,
+    720
+  ],
+  "font_size": 52,
+  "font_path": null,
+  "background_color": [
+    30,
+    60,
+    120
+  ],
+  "text_color": [
+    255,
+    255,
+    255
+  ],
+  "accent_color": [
+    255,
+    215,
+    0
+  ],
+  "fps": 24,
+  "max_lines_per_slide": 4,
+  "language": "en",
+  "tts_slow": false,
+  "output_format": "mp4",
+  "title_font_size": 72,
+  "title_text": "",
+  "min_slide_duration": 2.0
+}
+2026-03-13 22:20:41,059 - ERROR - Failed to generate video: Input file not found: input.txt
+2026-03-13 22:20:41,060 - ERROR - Failed to generate video: Input file not found: input.txt
+2026-03-13 22:21:26,773 - WARNING - Failed to load config file: Expecting value: line 2 column 1 (char 1). Using defaults.
+2026-03-13 22:21:26,773 - INFO - Configuration:
+{
+  "slide_duration": 2.8,
+  "resolution": [
+    1280,
+    720
+  ],
+  "font_size": 52,
+  "font_path": null,
+  "background_color": [
+    30,
+    60,
+    120
+  ],
+  "text_color": [
+    255,
+    255,
+    255
+  ],
+  "accent_color": [
+    255,
+    215,
+    0
+  ],
+  "fps": 24,
+  "max_lines_per_slide": 4,
+  "language": "en",
+  "tts_slow": false,
+  "output_format": "mp4",
+  "title_font_size": 72,
+  "title_text": "",
+  "min_slide_duration": 2.0
+}
+2026-03-13 22:21:26,778 - INFO - Reading input from input.txt
+2026-03-13 22:21:26,783 - INFO - Using temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7
+2026-03-13 22:21:26,783 - INFO - Split text into 17 scenes
+2026-03-13 22:21:26,784 - INFO - Generated 17 scenes
+2026-03-13 22:21:26,844 - INFO - Generated slide 0: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_000.png
+2026-03-13 22:21:26,845 - INFO - Generating narration 0: 'Hello everyone! Are you ready to step into the wor...'
+2026-03-13 22:21:27,396 - INFO - Generated audio 0: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_000.mp3
+2026-03-13 22:21:27,592 - INFO - Generated slide 1: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_001.png
+2026-03-13 22:21:27,593 - INFO - Generating narration 1: 'We're excited to invite you to our upcoming Python...'
+2026-03-13 22:21:28,063 - INFO - Generated audio 1: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_001.mp3
+2026-03-13 22:21:28,241 - INFO - Generated slide 2: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_002.png
+2026-03-13 22:21:28,241 - INFO - Generating narration 2: 'In just 3 Hours, you'll gain practical, hands-on e...'
+2026-03-13 22:21:29,816 - INFO - Generated audio 2: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_002.mp3
+2026-03-13 22:21:30,000 - INFO - Generated slide 3: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_003.png
+2026-03-13 22:21:30,001 - INFO - Generating narration 3: 'in the world....'
+2026-03-13 22:21:30,679 - INFO - Generated audio 3: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_003.mp3
+2026-03-13 22:21:30,857 - INFO - Generated slide 4: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_004.png
+2026-03-13 22:21:30,858 - INFO - Generating narration 4: 'This session is designed for beginners, students, ...'
+2026-03-13 22:21:31,972 - INFO - Generated audio 4: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_004.mp3
+2026-03-13 22:21:32,157 - INFO - Generated slide 5: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_005.png
+2026-03-13 22:21:32,158 - INFO - Generating narration 5: 'We'll begin with a clear and engaging introduction...'
+2026-03-13 22:21:32,625 - INFO - Generated audio 5: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_005.mp3
+2026-03-13 22:21:32,861 - INFO - Generated slide 6: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_006.png
+2026-03-13 22:21:32,862 - INFO - Generating narration 6: 'You'll learn the fundamentals — variables, data ty...'
+2026-03-13 22:21:33,499 - INFO - Generated audio 6: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_006.mp3
+2026-03-13 22:21:33,699 - INFO - Generated slide 7: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_007.png
+2026-03-13 22:21:33,700 - INFO - Generating narration 7: 'And most importantly — you won't just watch. You'l...'
+2026-03-13 22:21:34,473 - INFO - Generated audio 7: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_007.mp3
+2026-03-13 22:21:34,767 - INFO - Generated slide 8: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_008.png
+2026-03-13 22:21:34,768 - INFO - Generating narration 8: 'Through guided, hands-on exercises, you'll write r...'
+2026-03-13 22:21:36,276 - INFO - Generated audio 8: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_008.mp3
+2026-03-13 22:21:36,549 - INFO - Generated slide 9: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_009.png
+2026-03-13 22:21:36,549 - INFO - Generating narration 9: 'Python is used everywhere — in data analytics, aut...'
+2026-03-13 22:21:37,145 - INFO - Generated audio 9: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_009.mp3
+2026-03-13 22:21:37,343 - INFO - Generated slide 10: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_010.png
+2026-03-13 22:21:37,344 - INFO - Generating narration 10: 'web development, and business solutions....'
+2026-03-13 22:21:37,770 - INFO - Generated audio 10: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_010.mp3
+2026-03-13 22:21:37,943 - INFO - Generated slide 11: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_011.png
+2026-03-13 22:21:37,944 - INFO - Generating narration 11: 'This workshop is your first step toward unlocking ...'
+2026-03-13 22:21:38,696 - INFO - Generated audio 11: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_011.mp3
+2026-03-13 22:21:38,908 - INFO - Generated slide 12: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_012.png
+2026-03-13 22:21:38,909 - INFO - Generating narration 12: 'At the end of the session, you'll receive a certif...'
+2026-03-13 22:21:40,485 - INFO - Generated audio 12: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_012.mp3
+2026-03-13 22:21:40,651 - INFO - Generated slide 13: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_013.png
+2026-03-13 22:21:40,652 - INFO - Generating narration 13: 'Mark your calendar: 08 March 2026. Duration: 3 Hou...'
+2026-03-13 22:21:41,149 - INFO - Generated audio 13: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_013.mp3
+2026-03-13 22:21:41,422 - INFO - Generated slide 14: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_014.png
+2026-03-13 22:21:41,423 - INFO - Generating narration 14: 'One focused session. Practical knowledge. Immediat...'
+2026-03-13 22:21:41,882 - INFO - Generated audio 14: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_014.mp3
+2026-03-13 22:21:42,112 - INFO - Generated slide 15: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_015.png
+2026-03-13 22:21:42,113 - INFO - Generating narration 15: 'Seats are limited — so register now and secure you...'
+2026-03-13 22:21:43,008 - INFO - Generated audio 15: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_015.mp3
+2026-03-13 22:21:43,205 - INFO - Generated slide 16: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\slide_016.png
+2026-03-13 22:21:43,206 - INFO - Generating narration 16: 'We look forward to seeing you there. Let's start c...'
+2026-03-13 22:21:43,657 - INFO - Generated audio 16: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7\audio_016.mp3
+2026-03-13 22:21:43,779 - INFO - Composing video with 17 slides
+2026-03-13 22:21:43,925 - INFO - Added clip 0: duration 4.82s
+2026-03-13 22:21:44,058 - INFO - Added clip 1: duration 4.34s
+2026-03-13 22:21:44,196 - INFO - Added clip 2: duration 9.50s
+2026-03-13 22:21:44,326 - INFO - Added clip 3: duration 2.00s
+2026-03-13 22:21:44,457 - INFO - Added clip 4: duration 8.42s
+2026-03-13 22:21:44,596 - INFO - Added clip 5: duration 4.25s
+2026-03-13 22:21:44,719 - INFO - Added clip 6: duration 8.06s
+2026-03-13 22:21:44,858 - INFO - Added clip 7: duration 4.73s
+2026-03-13 22:21:44,985 - INFO - Added clip 8: duration 7.78s
+2026-03-13 22:21:45,125 - INFO - Added clip 9: duration 7.42s
+2026-03-13 22:21:45,248 - INFO - Added clip 10: duration 3.43s
+2026-03-13 22:21:45,381 - INFO - Added clip 11: duration 4.80s
+2026-03-13 22:21:45,512 - INFO - Added clip 12: duration 9.98s
+2026-03-13 22:21:45,652 - INFO - Added clip 13: duration 6.67s
+2026-03-13 22:21:45,778 - INFO - Added clip 14: duration 4.97s
+2026-03-13 22:21:45,912 - INFO - Added clip 15: duration 4.54s
+2026-03-13 22:21:46,051 - INFO - Added clip 16: duration 4.13s
+2026-03-13 22:21:46,051 - INFO - Concatenating clips...
+2026-03-13 22:21:46,189 - INFO - Writing video to output_video.mp4...
+2026-03-13 22:22:30,691 - INFO - Video successfully created: output_video.mp4
+2026-03-13 22:22:30,692 - INFO - Video generation complete: output_video.mp4
+2026-03-13 22:22:30,704 - INFO - Cleaned up temporary directory: C:\Users\MYPC\AppData\Local\Temp\video_gen_6m8qpyl7
+2026-03-13 22:23:58,420 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.29.2:5001
+2026-03-13 22:23:58,424 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-13 22:23:58,465 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-13 22:24:02,610 - WARNING -  * Debugger is active!
+2026-03-13 22:24:02,616 - INFO -  * Debugger PIN: 929-045-055
+2026-03-13 22:37:04,160 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-applehelp-1.0.2-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\applehelp\\__init__.py', reloading
+2026-03-13 22:37:04,162 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-applehelp-1.0.2-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\applehelp\\__init__.py', reloading
+2026-03-13 22:37:04,163 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-devhelp-1.0.2-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\devhelp\\__init__.py', reloading
+2026-03-13 22:37:04,165 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-devhelp-1.0.2-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\devhelp\\__init__.py', reloading
+2026-03-13 22:37:04,169 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-htmlhelp-2.0.0-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\htmlhelp\\__init__.py', reloading
+2026-03-13 22:37:04,170 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-htmlhelp-2.0.0-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\htmlhelp\\__init__.py', reloading
+2026-03-13 22:37:04,174 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-jsmath-1.0.1-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\jsmath\\__init__.py', reloading
+2026-03-13 22:37:04,176 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-jsmath-1.0.1-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\jsmath\\__init__.py', reloading
+2026-03-13 22:37:04,179 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-qthelp-1.0.3-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\qthelp\\__init__.py', reloading
+2026-03-13 22:37:04,181 - INFO -  * Detected change in 'c:\\Users\\MYPC\\anaconda3\\pkgs\\sphinxcontrib-qthelp-1.0.3-pyhd3eb1b0_0\\site-packages\\sphinxcontrib\\qthelp\\__init__.py', reloading
+2026-03-13 22:37:05,006 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-13 22:37:11,868 - WARNING -  * Debugger is active!
+2026-03-13 22:37:11,875 - INFO -  * Debugger PIN: 929-045-055
